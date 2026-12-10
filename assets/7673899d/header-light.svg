@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="손상우 Sangwoo Son Header">
+<defs><style>
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.07s}.d2{animation-delay:.14s}.d3{animation-delay:.22s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.75}to{transform:scale(2.6);opacity:0}}
+.drift{animation:drift 11s ease-in-out infinite alternate}
+.drift2{animation:drift2 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(56px,20px)}}
+@keyframes drift2{to{transform:translate(-64px,-18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="hc"><rect width="880" height="264" rx="22"/></clipPath>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="46"/></filter>
+<filter id="sh" x="-12%" y="-12%" width="124%" height="132%">
+  <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.08"/>
+</filter>
+<linearGradient id="g-accent" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#2563eb"/>
+  <stop offset="55%" stop-color="#7c3aed"/>
+  <stop offset="100%" stop-color="#db2777"/>
+</linearGradient></defs>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Pretendard Variable', Pretendard, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<g clip-path="url(#hc)">
+  <rect width="880" height="264" rx="22" fill="#f6f8fa"/>
+  <g filter="url(#blur)" opacity="0.24">
+    <circle class="drift" cx="120" cy="40" r="130" fill="#2563eb"/>
+    <circle class="drift2" cx="460" cy="240" r="140" fill="#7c3aed"/>
+    <circle class="drift" cx="810" cy="70" r="120" fill="#059669"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="263" rx="22" fill="none" stroke="#e2e8f0"/>
+
+  <!-- Left intro -->
+  <g class="up">
+    <rect x="40" y="34" width="234" height="26" rx="13" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="55" cy="47" r="4" fill="url(#g-accent)"/>
+    <text x="66" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#2563eb">AI · VISION · MODEL SERVING</text>
+  </g>
+
+  <g class="up d1">
+    <text x="40" y="108" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#0f172a">손상우</text>
+    <text x="164" y="108" font-size="23" font-weight="500" fill="#64748b">Sangwoo Son</text>
+  </g>
+
+  <g class="up d2">
+    <text x="40" y="146" font-size="16" font-weight="600" fill="#334155">Vision AI 모델 학습부터 FastAPI · Django · Docker</text>
+    <text x="40" y="170" font-size="16" font-weight="600" fill="#334155">비동기 서빙까지 End-to-End로 연결합니다.</text>
+  </g>
+
+  <g class="up d3"><rect x="40" y="194" width="84" height="28" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<circle cx="52.0" cy="208.0" r="3.6" fill="#2563eb"/>
+<text x="61.0" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#334155">Vision AI</text>
+<rect x="132" y="194" width="146" height="28" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<circle cx="144.0" cy="208.0" r="3.6" fill="#059669"/>
+<text x="153.0" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#334155">Async Model Serving</text>
+<rect x="286" y="194" width="137" height="28" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<circle cx="298.2" cy="208.0" r="3.6" fill="#7c3aed"/>
+<text x="307.2" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#334155">Synthetic Data QA</text>
+<rect x="431" y="194" width="70" height="28" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+<circle cx="443.2" cy="208.0" r="3.6" fill="#d97706"/>
+<text x="452.2" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#334155">Docker</text></g>
+
+  <!-- Right LIVE Serving Pipeline Widget -->
+  <g transform="translate(556 26)" class="up d2">
+    <rect width="292" height="212" rx="18" fill="#ffffff" stroke="#e2e8f0" filter="url(#sh)"/>
+    <circle class="pulse" cx="24" cy="24" r="4.5" fill="#059669"/>
+    <circle cx="24" cy="24" r="4.5" fill="#059669"/>
+    <text x="36" y="28.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">LIVE PIPELINE</text>
+    <text x="274" y="28.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">Docker · 5 svcs</text>
+
+    <!-- Mini pipeline flow -->
+    <g transform="translate(16 44)">
+      <rect width="260" height="58" rx="12" fill="#f6f8fa" stroke="#e2e8f0"/>
+      <rect x="10" y="14" width="70" height="30" rx="8" fill="#dbeafe"/>
+      <text x="45" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563eb">YOLO11</text>
+
+      <line x1="82" y1="29" x2="96" y2="29" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <circle cy="29" r="3" fill="#2563eb">
+        <animate attributeName="cx" values="82;96;82" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+
+      <rect x="98" y="14" width="66" height="30" rx="8" fill="#d1fae5"/>
+      <text x="131" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#059669">FastAPI</text>
+
+      <line x1="166" y1="29" x2="180" y2="29" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 2"/>
+      <circle cy="29" r="3" fill="#059669">
+        <animate attributeName="cx" values="166;180;166" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+
+      <rect x="182" y="14" width="68" height="30" rx="8" fill="#ede9fe"/>
+      <text x="216" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#7c3aed">Celery</text>
+    </g>
+
+    <!-- Live Metrics -->
+    <g transform="translate(18 118)">
+      <text x="0" y="12" font-size="11.5" font-weight="600" fill="#64748b">Unseen LOSO Accuracy</text>
+      <text x="256" y="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2563eb">85.1%</text>
+      <rect x="0" y="20" width="256" height="7" rx="3.5" fill="#e2e8f0"/>
+      <rect x="0" y="20" width="218" height="7" rx="3.5" fill="#2563eb"/>
+
+      <text x="0" y="48" font-size="11.5" font-weight="600" fill="#64748b">Async HTTP Latency</text>
+      <text x="256" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#059669">40 ms (-80.95%)</text>
+      <rect x="0" y="56" width="256" height="7" rx="3.5" fill="#e2e8f0"/>
+      <rect x="0" y="56" width="207" height="7" rx="3.5" fill="#059669"/>
+
+      <text x="0" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">RTX 3060 Infer: 22.15 ms · Thesis: 99.03%</text>
+    </g>
+  </g>
+</g>
+</g>
+</svg>

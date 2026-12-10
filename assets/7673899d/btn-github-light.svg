@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 129 36" width="129" height="36" role="img" aria-label="GitHub Repo">
+<defs><style>
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.07s}.d2{animation-delay:.14s}.d3{animation-delay:.22s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.75}to{transform:scale(2.6);opacity:0}}
+.drift{animation:drift 11s ease-in-out infinite alternate}
+.drift2{animation:drift2 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(56px,20px)}}
+@keyframes drift2{to{transform:translate(-64px,-18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Pretendard Variable', Pretendard, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="0.5" y="0.5" width="128" height="35" rx="17.5" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="18" cy="18" r="4" fill="#2563eb"/>
+<text x="71.5" y="22.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">GitHub Repo</text>
+</g>
+</svg>
