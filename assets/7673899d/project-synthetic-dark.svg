@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img" aria-label="03 Synthetic Data &amp; Generative Lab">
+<defs><style>
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.07s}.d2{animation-delay:.14s}.d3{animation-delay:.22s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.75}to{transform:scale(2.6);opacity:0}}
+.drift{animation:drift 11s ease-in-out infinite alternate}
+.drift2{animation:drift2 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(56px,20px)}}
+@keyframes drift2{to{transform:translate(-64px,-18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="pc-03"><rect width="880" height="214" rx="20"/></clipPath>
+<filter id="pb-03" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="38"/></filter></defs>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Pretendard Variable', Pretendard, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<g clip-path="url(#pc-03)">
+  <rect width="880" height="214" rx="20" fill="#161b22"/>
+  <circle cx="820" cy="40" r="120" fill="#a78bfa" opacity="0.28" filter="url(#pb-03)"/>
+  <rect x="0" y="0" width="6" height="214" fill="#a78bfa"/>
+  <rect x="0.5" y="0.5" width="879" height="213" rx="20" fill="none" stroke="#30363d"/>
+
+  <!-- Left content -->
+  <text x="34" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#a78bfa">03</text>
+  <rect x="62" y="25" width="159" height="24" rx="12" fill="#2e1065"/>
+  <text x="141.6" y="41" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a78bfa">단독 구현 · 생성모델 &amp; QA</text>
+
+  <text x="34" y="76" font-size="21" font-weight="800" letter-spacing="-0.4" fill="#f0f6fc">Synthetic Data &amp; Generative Lab</text>
+  <text x="34" y="102" font-size="13.8" fill="#c9d1d9">동일 기준선(Fruits-360)에서 Augmentation · VAE · GAN · WGAN-GP · Diffusion 5종을 비교하고,</text>
+  <text x="34" y="122" font-size="13.8" fill="#c9d1d9">이미지 품질 자동 점검(QA) 및 Train/Val/Test 데이터 누수(Leakage) 검증 파이프라인을 구축했습니다.</text>
+
+  <rect x="34" y="132" width="74" height="24" rx="12" fill="#1f2631" stroke="#30363d"/>
+<circle cx="46.0" cy="144.0" r="3.6" fill="#a78bfa"/>
+<text x="55.0" y="147.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">PyTorch</text>
+<rect x="114" y="132" width="56" height="24" rx="12" fill="#1f2631" stroke="#30363d"/>
+<circle cx="125.8" cy="144.0" r="3.6" fill="#a78bfa"/>
+<text x="134.8" y="147.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">VAE</text>
+<rect x="176" y="132" width="56" height="24" rx="12" fill="#1f2631" stroke="#30363d"/>
+<circle cx="187.8" cy="144.0" r="3.6" fill="#a78bfa"/>
+<text x="196.8" y="147.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">GAN</text>
+<rect x="238" y="132" width="76" height="24" rx="12" fill="#1f2631" stroke="#30363d"/>
+<circle cx="249.8" cy="144.0" r="3.6" fill="#a78bfa"/>
+<text x="258.8" y="147.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">WGAN-GP</text>
+<rect x="320" y="132" width="80" height="24" rx="12" fill="#1f2631" stroke="#30363d"/>
+<circle cx="331.5" cy="144.0" r="3.6" fill="#a78bfa"/>
+<text x="340.5" y="147.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">Diffusion</text>
+<rect x="405" y="132" width="72" height="24" rx="12" fill="#1f2631" stroke="#30363d"/>
+<circle cx="417.3" cy="144.0" r="3.6" fill="#a78bfa"/>
+<text x="426.3" y="147.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">Data QA</text>
+
+  <!-- Right visual KPI panel -->
+  <g transform="translate(604 20)">
+    <rect width="256" height="174" rx="15" fill="#1f2631" stroke="#30363d"/>
+    
+  <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8b949e">SYNTHETIC PIPELINE</text>
+  <text x="18" y="70" font-size="36" font-weight="800" letter-spacing="-1.0" fill="#a78bfa">5 <tspan font-size="20" font-weight="700">Methods</tspan></text>
+  <text x="18" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#c9d1d9">Aug · VAE · GAN</text>
+  <text x="18" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#c9d1d9">WGAN-GP · Diffusion</text>
+  <rect x="18" y="128" width="102" height="24" rx="7" fill="#2e1065"/>
+  <text x="69" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#a78bfa">Image QA ✓</text>
+  <rect x="128" y="128" width="110" height="24" rx="7" fill="#500724"/>
+  <text x="183" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#f472b6">Leakage ✓</text>
+  </g>
+</g>
+</g>
+</svg>
