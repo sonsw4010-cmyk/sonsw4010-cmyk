@@ -62,7 +62,7 @@
 <text x="452.2" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#c9d1d9">Docker</text></g>
 
   <!-- Right LIVE Serving Pipeline Widget -->
-  <g transform="translate(556 26)" class="up d2">
+  <g transform="translate(556 26)"><g class="up d2">
     <rect width="292" height="212" rx="18" fill="#1f2631" stroke="#30363d" filter="url(#sh)"/>
     <circle class="pulse" cx="24" cy="24" r="4.5" fill="#34d399"/>
     <circle cx="24" cy="24" r="4.5" fill="#34d399"/>
@@ -106,7 +106,7 @@
 
       <text x="0" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">RTX 3060 Infer: 22.15 ms · Thesis: 99.03%</text>
     </g>
-  </g>
+  </g></g>
 </g>
 </g>
 </svg>
