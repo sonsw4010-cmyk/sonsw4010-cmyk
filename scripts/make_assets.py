@@ -203,7 +203,7 @@ def render_header(theme: str) -> str:
   <g class="up d3">{skill_chips}</g>
 
   <!-- Right LIVE Serving Pipeline Widget -->
-  <g transform="translate(556 26)" class="up d2">
+  <g transform="translate(556 26)"><g class="up d2">
     <rect width="292" height="212" rx="18" fill="{t['tile']}" stroke="{t['border']}" filter="url(#sh)"/>
     <circle class="pulse" cx="24" cy="24" r="4.5" fill="{t['emerald']}"/>
     <circle cx="24" cy="24" r="4.5" fill="{t['emerald']}"/>
@@ -247,7 +247,7 @@ def render_header(theme: str) -> str:
 
       <text x="0" y="81" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">RTX 3060 Infer: 22.15 ms · Thesis: 99.03%</text>
     </g>
-  </g>
+  </g></g>
 </g>'''
     return wrap_svg(880, 264, "손상우 Sangwoo Son Header", body, defs)
 
