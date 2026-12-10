@@ -70,6 +70,15 @@
 
 <a href="https://github.com/ariuck/group_3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/other-kimchi-dark.svg"/><img src="assets/39c79568/other-kimchi-light.svg" width="49%" alt="조각김치(배추) 이물검출 시스템 (팀 프로젝트 · 데이터 라벨링 · 휴먼 QA)"/></picture></a> <a href="https://github.com/wlgptjd333/body-hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/other-bodyhero-dark.svg"/><img src="assets/39c79568/other-bodyhero-light.svg" width="49%" alt="Body Hero 졸업작품 (팀 프로젝트 · 동작 학습 데이터 · 몬스터 디자인)"/></picture></a>
 
+<details>
+<summary><b>팀 프로젝트 상세 보기 (조각김치 이물검출 · Body Hero 졸업작품)</b></summary>
+<br/>
+<table>
+<tr><td width="110" nowrap><b>조각김치 이물검출</b></td><td>제조 라인 배추 이미지의 이물을 <code>YOLO11</code>로 검출하고 Django/DRF·FastAPI·Lakehouse 대시보드로 품질 판정(<code>OK/NG/UNKNOWN</code>)을 제공하는 팀 프로젝트 · <b>담당</b>: 학습 데이터 라벨링 및 휴먼 QA(오라벨·경계 케이스 검수)</td></tr>
+<tr><td nowrap><b>Body Hero<br/>(졸업작품·논문)</b></td><td>협성대 컴퓨터공학과 학사학위 졸업논문 <i>「단일 웹캠 기반 경량 1D-CNN 동작 인식을 활용한 실시간 2D 복싱 체감형 게임의 설계 및 구현」</i> 공동저자(2026.10) · <b>담당</b>: 3인 공동 7종 동작 데이터셋(1,105개 녹화본 · 66,300프레임) 수집·학습 및 Stage 1~6 음식 테마 몬스터 6종(햄버거·콜라·감자튀김·피자·치킨·마라탕 보스) 캐릭터 디자인 · <b>팀 성과</b>: 평가 기준 정확도 <b>99.03%</b>, CPU 프레임당 <b>~11 ms</b>(30 FPS), <code>v1.1.0</code> 배포</td></tr>
+</table>
+</details>
+
 <br/>
 
 ## 🛠 Tech Stack
