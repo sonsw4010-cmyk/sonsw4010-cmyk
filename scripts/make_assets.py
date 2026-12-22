@@ -104,6 +104,16 @@ def text_width(s: str, size: float, bold: bool = False) -> float:
     return w * size * (1.06 if bold else 1.0)
 
 
+def mono_width(s: str, size: float, bold: bool = False) -> float:
+    w = 0.0
+    for ch in s:
+        if 0xAC00 <= ord(ch) <= 0xD7A3 or ord(ch) > 0x2E80:
+            w += 0.98
+        else:
+            w += 0.62
+    return w * size * (1.05 if bold else 1.0)
+
+
 def wrap_svg(w: int, h: int, label: str, body: str, defs: str = "") -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
@@ -127,7 +137,7 @@ def render_chips(
     out = []
     x0 = x
     for label, dot_color in items:
-        w = max(56.0, text_width(label, size) + 30)
+        w = max(56.0, mono_width(label, size) + 30)
         if x + w > max_x and x > x0:
             x = x0
             y += h + 7
@@ -166,12 +176,12 @@ def render_header(theme: str) -> str:
             ("Docker", t["amber"]),
         ],
         x=40,
-        y=194,
-        max_x=540,
+        y=198,
+        max_x=544,
         t=t,
-        size=12,
-        h=28,
-        gap=8,
+        size=11,
+        h=26,
+        gap=6,
     )
 
     body = f'''<g clip-path="url(#hc)">
@@ -334,8 +344,8 @@ def render_small_card(
     soft = t[soft_key]
     cid = f"sc-{accent_key}"
     defs = f'<clipPath id="{cid}"><rect width="430" height="172" rx="18"/></clipPath>'
-    bw = max(120.0, text_width(badge, 11, bold=True) + 20)
-    hw = max(120.0, text_width(highlight, 11.5, bold=True) + 20)
+    bw = min(386.0, max(120.0, text_width(badge, 11, bold=True) + 22))
+    hw = min(386.0, max(120.0, mono_width(highlight, 11, bold=True) + 22))
 
     body = f'''<g clip-path="url(#{cid})">
   <rect width="430" height="172" rx="18" fill="{t['card']}"/>
@@ -359,19 +369,20 @@ def render_small_card(
 def render_stack(theme: str) -> str:
     t = THEMES[theme]
     cols = [
-        ("AI · Vision", "blue", "blue_soft", ["Python", "PyTorch", "YOLO11 Pose", "OpenCV", "ResNet-18", "scikit-learn"]),
-        ("Backend · Serving", "emerald", "emerald_soft", ["FastAPI", "Django", "DRF", "Celery", "Redis", "PostgreSQL"]),
-        ("Data · Infra", "violet", "violet_soft", ["Docker Compose", "Pandas", "NumPy", "Chart.js", "Git / GitHub", "WSL2 Ubuntu"]),
+        ("AI · Vision", "blue", "blue_soft", ["Python", "PyTorch", "YOLO11", "OpenCV", "scikit-learn", "Hugging Face", "MediaPipe"]),
+        ("Backend · Serving", "emerald", "emerald_soft", ["FastAPI", "Django", "DRF", "Celery", "Redis", "JWT", "PostgreSQL", "REST API"]),
+        ("Data · Infra", "violet", "violet_soft", ["Docker Compose", "Pandas", "NumPy", "Chart.js", "pytest", "Git / GitHub", "Linux"]),
     ]
     panels = []
     for idx, (heading, ak, sk, items) in enumerate(cols):
         gx = 20 + idx * 284
         accent = t[ak]
         soft = t[sk]
+        hw = min(240.0, max(116.0, mono_width(heading, 11.5, bold=True) + 36))
         chip_svg = render_chips([(it, accent) for it in items], x=16, y=54, max_x=256, t=t, size=11, h=25, gap=6)
         panels.append(f'''<g transform="translate({gx} 18)">
   <rect width="272" height="162" rx="15" fill="{t['tile']}" stroke="{t['border']}"/>
-  <rect x="16" y="16" width="136" height="24" rx="12" fill="{soft}"/>
+  <rect x="16" y="16" width="{hw:.0f}" height="24" rx="12" fill="{soft}"/>
   <circle cx="28" cy="28" r="4" fill="{accent}"/>
   <text x="38" y="32" font-family="{MONO}" font-size="11.5" font-weight="700" fill="{accent}">{escape(heading)}</text>
   {chip_svg}
@@ -468,11 +479,11 @@ def build_all() -> None:
 
         files[f"other-kimchi-{theme}.svg"] = render_small_card(
             title="조각김치(배추) 이물검출 시스템",
-            badge="팀 프로젝트 · Data-Centric QA · 라벨링 검수",
-            line1="YOLO11 이물 검출 모델의 학습 데이터 라벨링 및",
-            line2="휴먼 QA(오라벨·경계 케이스 검수)로 데이터 품질을 관리했습니다.",
-            highlight="Data Quality · 오라벨·경계 케이스 검수",
-            foot="YOLO11 · FastAPI · Django/DRF · Lakehouse",
+            badge="팀 프로젝트 · 데이터 QA · YOLO 개선 · PR #30",
+            line1="YOLO11 이물 검출 학습 데이터 라벨링·휴먼 QA,",
+            line2="v6 성능 실험(exp160~166) 및 파이프라인 검수를 담당했습니다.",
+            highlight="Data QA · YOLO v6 (exp160~166) · PR #30",
+            foot="YOLO11 · FastAPI · Django/DRF · Docker 7 svcs",
             accent_key="amber",
             soft_key="amber_soft",
             theme=theme,

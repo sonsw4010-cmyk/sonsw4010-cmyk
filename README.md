@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/header-dark.svg"/><img src="assets/39c79568/header-light.svg" width="100%" alt="손상우 Sangwoo Son — Vision AI 모델 학습부터 FastAPI · Django · Docker 서빙까지 연결하는 개발자입니다."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/header-dark.svg"/><img src="assets/cf05c55e/header-light.svg" width="100%" alt="손상우 Sangwoo Son — Vision AI 모델 학습부터 FastAPI · Django · Docker 서빙까지 연결하는 개발자입니다."/></picture>
 
-<a href="#-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-projects-dark.svg"/><img src="assets/39c79568/btn-projects-light.svg" height="36" alt="Projects"/></picture></a> <a href="#-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-stack-dark.svg"/><img src="assets/39c79568/btn-stack-light.svg" height="36" alt="Tech Stack"/></picture></a> <a href="https://sonsw4010-cmyk.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-portfolio-dark.svg"/><img src="assets/39c79568/btn-portfolio-light.svg" height="36" alt="Portfolio Site"/></picture></a> <a href="mailto:sonsw76@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-email-dark.svg"/><img src="assets/39c79568/btn-email-light.svg" height="36" alt="Email"/></picture></a>
+<a href="#-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-projects-dark.svg"/><img src="assets/cf05c55e/btn-projects-light.svg" height="36" alt="Projects"/></picture></a> <a href="#-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-stack-dark.svg"/><img src="assets/cf05c55e/btn-stack-light.svg" height="36" alt="Tech Stack"/></picture></a> <a href="https://sonsw4010-cmyk.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-portfolio-dark.svg"/><img src="assets/cf05c55e/btn-portfolio-light.svg" height="36" alt="Portfolio Site"/></picture></a> <a href="mailto:sonsw76@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-email-dark.svg"/><img src="assets/cf05c55e/btn-email-light.svg" height="36" alt="Email"/></picture></a>
 
 </div>
 
@@ -12,9 +12,9 @@
 
 ## 🚀 Projects
 
-<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/project-vision-dark.svg"/><img src="assets/39c79568/project-vision-light.svg" width="100%" alt="01 Vision Action Platform: YOLO11 Pose 기반 17종 동작·이상행동 추론 및 스켈레톤 합성 웹 플랫폼 (LOSO 85.1%, Docker 5개 서비스)"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/project-vision-dark.svg"/><img src="assets/cf05c55e/project-vision-light.svg" width="100%" alt="01 Vision Action Platform: YOLO11 Pose 기반 17종 동작·이상행동 추론 및 스켈레톤 합성 웹 플랫폼 (LOSO 85.1%, Docker 5개 서비스)"/></picture></a>
 
-<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-github-dark.svg"/><img src="assets/39c79568/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-github-dark.svg"/><img src="assets/cf05c55e/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
 
 <details>
 <summary><b>자세히 보기</b></summary>
@@ -30,9 +30,9 @@
 
 <br/>
 
-<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/project-beans-dark.svg"/><img src="assets/39c79568/project-beans-light.svg" width="100%" alt="02 FastAPI ResNet-18 동기·비동기 AI 서빙: 콩잎 질병 3클래스 분류 모델 서빙 및 성능 벤치마크 (비동기 HTTP 응답 80.95% 단축, GPU 추론 22.15 ms)"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/project-beans-dark.svg"/><img src="assets/cf05c55e/project-beans-light.svg" width="100%" alt="02 FastAPI ResNet-18 동기·비동기 AI 서빙: 콩잎 질병 3클래스 분류 모델 서빙 및 성능 벤치마크 (비동기 HTTP 응답 80.95% 단축, GPU 추론 22.15 ms)"/></picture></a>
 
-<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-github-dark.svg"/><img src="assets/39c79568/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-github-dark.svg"/><img src="assets/cf05c55e/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
 
 <details>
 <summary><b>자세히 보기</b></summary>
@@ -48,9 +48,9 @@
 
 <br/>
 
-<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/project-synthetic-dark.svg"/><img src="assets/39c79568/project-synthetic-light.svg" width="100%" alt="03 Synthetic Data & Generative Lab: Augmentation · VAE · GAN · WGAN-GP · Diffusion 비교 및 이미지 QA · Leakage 검증"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/project-synthetic-dark.svg"/><img src="assets/cf05c55e/project-synthetic-light.svg" width="100%" alt="03 Synthetic Data & Generative Lab: Augmentation · VAE · GAN · WGAN-GP · Diffusion 비교 및 이미지 QA · Leakage 검증"/></picture></a>
 
-<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/btn-github-dark.svg"/><img src="assets/39c79568/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/btn-github-dark.svg"/><img src="assets/cf05c55e/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
 
 <details>
 <summary><b>자세히 보기</b></summary>
@@ -59,7 +59,7 @@
 <tr><td width="80" nowrap><b>역할</b></td><td><b>단독 구현 · 생성모델 비교 &amp; 데이터 품질 검증</b> (5종 합성 기법 비교 실험, 이미지 QA 자동화 및 데이터 누수 방지 스크립트)</td></tr>
 <tr><td nowrap><b>문제</b></td><td>제한된 실데이터를 보완하기 위해 어떤 합성 데이터 생성 기법이 실제 학습에 적합한지 Domain Gap과 데이터 누수 관점에서 검증</td></tr>
 <tr><td nowrap><b>한 일</b></td><td>Fruits-360(<code>Apple Red 1</code>, <code>Banana 1</code>) 기준 Train/Val/Test 분할 → <b>Day 01</b>: Train Augmentation 메타데이터화 · <b>VAE</b> 복원 및 랜덤 샘플링 → <b>Day 02</b>: 동일 Train 데이터로 <b>GAN · WGAN-GP · Diffusion</b> 생성 결과 비교 · <code>06_qa_images.py</code>(이미지 QA) 및 <code>07_check_leakage.py</code>(데이터 누수 점검) 스크립트 구성</td></tr>
-<tr><td nowrap><b>결과</b></td><td>전통 증강부터 VAE·GAN·WGAN-GP·Diffusion까지 동일 기준으로 재현 가능한 8단계 파이프라인과 QA·Leakage 검증 체크리스트 구축</td></tr>
+<tr><td nowrap><b>결과</b></td><td>Day 01 증강 <b>838장 QA 100% PASS · Leakage 0건</b> 검증 · Day 02 Apple(<b>38/40 PASS</b>)·Banana(<b>37/39 PASS</b>) Automatic QA로 동일 Prompt+Seed 중복(각 2건) 자동 탐지 및 5종 생성기법 비교·Human QA 선별 기준 수립</td></tr>
 <tr><td nowrap><b>한계</b></td><td>단일 과일 클래스(소규모 해상도) 중심 실험이라 복합 배경이나 산업 현장 이미지에 대한 다운스트림 분류 성능 비교는 미진행</td></tr>
 </table>
 </details>
@@ -68,14 +68,14 @@
 
 ## 🤝 Team Projects & More
 
-<a href="https://github.com/ariuck/group_3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/other-kimchi-dark.svg"/><img src="assets/39c79568/other-kimchi-light.svg" width="49%" alt="조각김치(배추) 이물검출 시스템 (팀 프로젝트 · 데이터 라벨링 · 휴먼 QA)"/></picture></a> <a href="https://github.com/wlgptjd333/body-hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/other-bodyhero-dark.svg"/><img src="assets/39c79568/other-bodyhero-light.svg" width="49%" alt="Body Hero 졸업작품 (팀 프로젝트 · 동작 학습 데이터 · 몬스터 디자인)"/></picture></a>
+<a href="https://github.com/ariuck/group_3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/other-kimchi-dark.svg"/><img src="assets/cf05c55e/other-kimchi-light.svg" width="49%" alt="조각김치(배추) 이물검출 시스템 (팀 프로젝트 · 데이터 라벨링 · 휴먼 QA)"/></picture></a> <a href="https://github.com/wlgptjd333/body-hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/other-bodyhero-dark.svg"/><img src="assets/cf05c55e/other-bodyhero-light.svg" width="49%" alt="Body Hero 졸업작품 (팀 프로젝트 · 동작 학습 데이터 · 몬스터 디자인)"/></picture></a>
 
 <details>
 <summary><b>팀 프로젝트 상세 보기 (조각김치 이물검출 · Body Hero 졸업작품)</b></summary>
 <br/>
 <table>
-<tr><td width="110" nowrap><b>조각김치 이물검출<br/>(3조 김치워리어)</b></td><td>제조 라인 배추 이미지의 이물을 <code>YOLO11</code>로 검출하고 <b>Django/DRF · JWT · Redis · Celery · FastAPI · PostgreSQL · Lakehouse</b> 및 <b>Docker Compose(7컨테이너) · Prometheus · Grafana · Discord 알림</b>까지 연결한 End-to-End AI 서빙 팀 프로젝트 · <b>담당</b>: 학습 데이터 라벨링·휴먼 QA, <b>YOLO v6 모델 성능 개선 실험</b>(P2 COCO 시프트 넥 89.9% 이식·소형 갈변 보호 증강·cls 손실 2배 2-seed, <code>exp160~166</code>), <b>관리자 화면(SCR-07) 설계</b>, <b>DB·문서·코드 파이프라인 일관성 검수(PR #30)</b></td></tr>
-<tr><td nowrap><b>Body Hero<br/>(졸업작품·논문)</b></td><td>협성대 컴퓨터공학과 학사학위 졸업논문 <i>「단일 웹캠 기반 경량 1D-CNN 동작 인식을 활용한 실시간 2D 복싱 체감형 게임의 설계 및 구현」</i> 공동저자(2026.10) · <b>담당</b>: 3인 공동 7종 동작 데이터셋(1,105개 녹화본 · 66,300프레임) 수집·학습 및 Stage 1~6 음식 테마 몬스터 6종(햄버거·콜라·감자튀김·피자·치킨·마라탕 보스) 캐릭터 디자인 · <b>팀 성과</b>: 평가 기준 정확도 <b>99.03%</b>, CPU 프레임당 <b>~11 ms</b>(30 FPS), <code>v1.1.0</code> 배포</td></tr>
+<tr><td width="110" nowrap><b>조각김치 이물검출<br/>(3조 김치워리어)</b></td><td>제조 라인 배추 이미지의 이물을 <code>YOLO11</code>로 검출하고 <b>Django/DRF · JWT · Redis · Celery · FastAPI · PostgreSQL · Lakehouse</b> 및 <b>Docker Compose(7컨테이너) · Prometheus · Grafana · Discord 알림</b>까지 연결한 End-to-End AI 서빙 팀 프로젝트 · <b>담당</b>: 학습 데이터 라벨링·휴먼 QA, <b>YOLO v6 모델 성능 개선 실험</b>(P2 COCO 시프트 넥 89.9% 이식·소형 갈변 보호 증강·cls 손실 2배 2-seed, <code>exp160~166</code>), <b>관리자 화면(SCR-07) 설계</b>, <b>DB·문서·코드 파이프라인 일관성 검수(<a href="https://github.com/ariuck/group_3/pull/30">PR #30 Merged</a>)</b></td></tr>
+<tr><td nowrap><b>Body Hero<br/>(졸업작품·논문)</b></td><td>협성대 컴퓨터공학과 학사학위 졸업논문 <i>「단일 웹캠 기반 경량 1D-CNN 동작 인식을 활용한 실시간 2D 복싱 체감형 게임의 설계 및 구현」</i> 공동저자(2026.10) · <b>담당</b>: 3인 공동 7종 동작 데이터셋(1,105개 녹화본 · 66,300프레임) 수집·학습 및 Stage 1~6 음식 테마 몬스터 6종(햄버거·콜라·감자튀김·피자·치킨·마라탕 보스) 캐릭터 디자인 · <b>팀 성과</b>: 평가 기준 정확도 <b>99.03%</b>, CPU 프레임당 <b>~11 ms</b>(30 FPS), <a href="https://github.com/wlgptjd333/body-hero/releases/tag/v1.1.0"><code>v1.1.0</code> 릴리즈</a></td></tr>
 </table>
 </details>
 
@@ -83,7 +83,7 @@
 
 ## 🛠 Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/39c79568/stack-dark.svg"/><img src="assets/39c79568/stack-light.svg" width="100%" alt="AI · Vision: Python, PyTorch, YOLO11 Pose, OpenCV, ResNet-18, scikit-learn / Backend · Serving: FastAPI, Django, DRF, Celery, Redis, PostgreSQL / Data · Infra: Docker Compose, Pandas, NumPy, Chart.js, Git, WSL2 Ubuntu"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cf05c55e/stack-dark.svg"/><img src="assets/cf05c55e/stack-light.svg" width="100%" alt="AI · Vision: Python, PyTorch, YOLO11, OpenCV, scikit-learn, Hugging Face, MediaPipe / Backend · Serving: FastAPI, Django, DRF, Celery, Redis, JWT, PostgreSQL, REST API / Data · Infra: Docker Compose, Pandas, NumPy, Chart.js, pytest, Git / GitHub, Linux"/></picture>
 
 <br/>
 

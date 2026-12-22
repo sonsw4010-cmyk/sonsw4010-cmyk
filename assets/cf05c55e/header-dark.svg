@@ -48,18 +48,18 @@
     <text x="40" y="170" font-size="16" font-weight="600" fill="#c9d1d9">비동기 서빙까지 End-to-End로 연결합니다.</text>
   </g>
 
-  <g class="up d3"><rect x="40" y="194" width="84" height="28" rx="14" fill="#1f2631" stroke="#30363d"/>
-<circle cx="52.0" cy="208.0" r="3.6" fill="#60a5fa"/>
-<text x="61.0" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#c9d1d9">Vision AI</text>
-<rect x="132" y="194" width="146" height="28" rx="14" fill="#1f2631" stroke="#30363d"/>
-<circle cx="144.0" cy="208.0" r="3.6" fill="#34d399"/>
-<text x="153.0" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#c9d1d9">Async Model Serving</text>
-<rect x="286" y="194" width="137" height="28" rx="14" fill="#1f2631" stroke="#30363d"/>
-<circle cx="298.2" cy="208.0" r="3.6" fill="#a78bfa"/>
-<text x="307.2" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#c9d1d9">Synthetic Data QA</text>
-<rect x="431" y="194" width="70" height="28" rx="14" fill="#1f2631" stroke="#30363d"/>
-<circle cx="443.2" cy="208.0" r="3.6" fill="#fbbf24"/>
-<text x="452.2" y="212.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#c9d1d9">Docker</text></g>
+  <g class="up d3"><rect x="40" y="198" width="91" height="26" rx="13" fill="#1f2631" stroke="#30363d"/>
+<circle cx="52.0" cy="211.0" r="3.6" fill="#60a5fa"/>
+<text x="61.0" y="214.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">Vision AI</text>
+<rect x="137" y="198" width="160" height="26" rx="13" fill="#1f2631" stroke="#30363d"/>
+<circle cx="149.4" cy="211.0" r="3.6" fill="#34d399"/>
+<text x="158.4" y="214.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">Async Model Serving</text>
+<rect x="303" y="198" width="146" height="26" rx="13" fill="#1f2631" stroke="#30363d"/>
+<circle cx="315.0" cy="211.0" r="3.6" fill="#a78bfa"/>
+<text x="324.0" y="214.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">Synthetic Data QA</text>
+<rect x="455" y="198" width="71" height="26" rx="13" fill="#1f2631" stroke="#30363d"/>
+<circle cx="466.9" cy="211.0" r="3.6" fill="#fbbf24"/>
+<text x="475.9" y="214.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#c9d1d9">Docker</text></g>
 
   <!-- Right LIVE Serving Pipeline Widget -->
   <g transform="translate(556 26)"><g class="up d2">
