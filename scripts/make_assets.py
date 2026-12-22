@@ -162,10 +162,11 @@ def render_header(theme: str) -> str:
 <filter id="sh" x="-12%" y="-12%" width="124%" height="132%">
   <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="{t['shadow']}"/>
 </filter>
-<linearGradient id="g-accent" x1="0" y1="0" x2="1" y2="1">
+<linearGradient id="g-accent" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="0" spreadMethod="reflect">
   <stop offset="0%" stop-color="{t['blue']}"/>
-  <stop offset="55%" stop-color="{t['violet']}"/>
-  <stop offset="100%" stop-color="{t['pink']}"/>
+  <stop offset="50%" stop-color="{t['violet']}"/>
+  <stop offset="100%" stop-color="{t['emerald']}"/>
+  <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="880 0" dur="10s" repeatCount="indefinite"/>
 </linearGradient>'''
 
     skill_chips = render_chips(
@@ -192,6 +193,7 @@ def render_header(theme: str) -> str:
     <circle class="drift" cx="810" cy="70" r="120" fill="{t['emerald']}"/>
   </g>
   <rect x="0.5" y="0.5" width="879" height="263" rx="22" fill="none" stroke="{t['border']}"/>
+  <rect x="0" y="0" width="880" height="3.5" fill="url(#g-accent)"/>
 
   <!-- Left intro -->
   <g class="up">
