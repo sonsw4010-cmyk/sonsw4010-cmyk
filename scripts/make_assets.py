@@ -334,8 +334,7 @@ def render_small_card(
     title: str,
     badge: str,
     line1: str,
-    line2: str,
-    highlight: str,
+    bars: list[tuple[str, str, float, bool]],
     foot: str,
     accent_key: str,
     soft_key: str,
@@ -345,27 +344,94 @@ def render_small_card(
     accent = t[accent_key]
     soft = t[soft_key]
     cid = f"sc-{accent_key}"
-    defs = f'<clipPath id="{cid}"><rect width="430" height="172" rx="18"/></clipPath>'
+    defs = f'<clipPath id="{cid}"><rect width="430" height="206" rx="18"/></clipPath>'
     bw = min(386.0, max(120.0, text_width(badge, 11, bold=True) + 22))
-    hw = min(386.0, max(120.0, mono_width(highlight, 11, bold=True) + 22))
+
+    bar_rows = []
+    for idx, (label, val_str, pct, is_key) in enumerate(bars):
+        ry = 112 + idx * 22
+        bar_w = max(8.0, min(142.0, 142.0 * pct))
+        fill = accent if is_key else t["muted"]
+        op = "1" if is_key else "0.48"
+        val_fill = accent if is_key else t["sub"]
+        lbl_weight = "700" if is_key else "500"
+        bar_rows.append(
+            f'  <text x="22" y="{ry}" font-size="11.5" font-weight="{lbl_weight}" fill="{t["sub"]}">{escape(label)}</text>\n'
+            f'  <rect x="196" y="{ry - 9}" width="142" height="9" rx="4.5" fill="{t["track"]}"/>\n'
+            f'  <rect x="196" y="{ry - 9}" width="{bar_w:.1f}" height="9" rx="4.5" fill="{fill}" opacity="{op}"/>\n'
+            f'  <text x="408" y="{ry}" text-anchor="end" font-family="{MONO}" font-size="11" font-weight="700" fill="{val_fill}">{escape(val_str)}</text>'
+        )
 
     body = f'''<g clip-path="url(#{cid})">
-  <rect width="430" height="172" rx="18" fill="{t['card']}"/>
+  <rect width="430" height="206" rx="18" fill="{t['card']}"/>
   <rect x="0" y="0" width="430" height="5" fill="{accent}"/>
-  <rect x="0.5" y="0.5" width="429" height="171" rx="18" fill="none" stroke="{t['border']}"/>
+  <rect x="0.5" y="0.5" width="429" height="205" rx="18" fill="none" stroke="{t['border']}"/>
 
-  <rect x="22" y="20" width="{bw:.0f}" height="23" rx="11.5" fill="{soft}"/>
-  <text x="{22 + bw / 2:.1f}" y="35.5" text-anchor="middle" font-size="11" font-weight="700" fill="{accent}">{escape(badge)}</text>
+  <rect x="22" y="18" width="{bw:.0f}" height="23" rx="11.5" fill="{soft}"/>
+  <text x="{22 + bw / 2:.1f}" y="33.5" text-anchor="middle" font-size="11" font-weight="700" fill="{accent}">{escape(badge)}</text>
 
-  <text x="22" y="68" font-size="16.5" font-weight="800" fill="{t['text']}">{escape(title)}</text>
-  <text x="22" y="92" font-size="13" fill="{t['sub']}">{escape(line1)}</text>
-  <text x="22" y="111" font-size="13" fill="{t['sub']}">{escape(line2)}</text>
+  <text x="22" y="65" font-size="16.5" font-weight="800" fill="{t['text']}">{escape(title)}</text>
+  <text x="22" y="86" font-size="12.5" fill="{t['sub']}">{escape(line1)}</text>
 
-  <rect x="22" y="124" width="{hw:.0f}" height="22" rx="6" fill="{t['tile']}" stroke="{t['border']}"/>
-  <text x="32" y="139" font-family="{MONO}" font-size="11" font-weight="700" fill="{accent}">{escape(highlight)}</text>
-  <text x="22" y="160" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">{escape(foot)}</text>
+{chr(10).join(bar_rows)}
+
+  <line x1="22" y1="175" x2="408" y2="175" stroke="{t['border']}"/>
+  <text x="22" y="193" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">{escape(foot)}</text>
 </g>'''
-    return wrap_svg(430, 172, title, body, defs)
+    return wrap_svg(430, 206, title, body, defs)
+
+
+def render_principles(theme: str) -> str:
+    t = THEMES[theme]
+    items = [
+        (
+            "01",
+            "실측과 자동 테스트로 확인",
+            "응답 지연·캐시·GPU 트레이드오프를",
+            "직접 측정해 기록하고 테스트로 검증합니다.",
+            "보고서 8종 · pytest · CI",
+            "blue",
+            "blue_soft",
+        ),
+        (
+            "02",
+            "데이터 품질·누수 선점검",
+            "보기 좋은 결과보다 학습 적합성을 우선해",
+            "자동 QA·휴먼 QA·누수 0건을 확인합니다.",
+            "QA 838/838 · Leakage 0",
+            "emerald",
+            "emerald_soft",
+        ),
+        (
+            "03",
+            "실패와 한계까지 코드와 일치",
+            "효과 없던 실험과 제약을 수치로 남기고",
+            "ERD·API·문서를 실제 코드와 맞춥니다.",
+            "exp160~166 · PR #30",
+            "violet",
+            "violet_soft",
+        ),
+    ]
+    panels = []
+    for idx, (num, title, l1, l2, tag, ak, sk) in enumerate(items):
+        gx = 20 + idx * 284
+        accent = t[ak]
+        soft = t[sk]
+        tw = min(236.0, max(120.0, mono_width(tag, 10.5, bold=True) + 20))
+        panels.append(f'''<g transform="translate({gx} 18)">
+  <rect width="272" height="148" rx="15" fill="{t['tile']}" stroke="{t['border']}"/>
+  <rect x="16" y="16" width="32" height="22" rx="11" fill="{soft}"/>
+  <text x="32" y="31" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="{accent}">{num}</text>
+  <text x="56" y="31.5" font-size="13.8" font-weight="800" fill="{t['text']}">{escape(title)}</text>
+  <text x="16" y="64" font-size="12.5" fill="{t['sub']}">{escape(l1)}</text>
+  <text x="16" y="84" font-size="12.5" fill="{t['sub']}">{escape(l2)}</text>
+  <rect x="16" y="106" width="{tw:.0f}" height="24" rx="7" fill="{t['card']}" stroke="{t['border']}"/>
+  <text x="26" y="122" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{accent}">{escape(tag)}</text>
+</g>''')
+
+    body = f'''<rect width="880" height="184" rx="20" fill="{t['card']}" stroke="{t['border']}"/>
+{"".join(panels)}'''
+    return wrap_svg(880, 184, "How I Work", body)
 
 
 def render_stack(theme: str) -> str:
@@ -455,16 +521,25 @@ def build_all() -> None:
             theme=theme,
         )
 
-        # Project 03 right panel
+        # Project 03 right panel (QA pass-rate bars + Leakage check)
         p3_right = f'''
-  <text x="18" y="28" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['muted']}">SYNTHETIC PIPELINE</text>
-  <text x="18" y="70" font-size="36" font-weight="800" letter-spacing="-1.0" fill="{t['violet']}">5 <tspan font-size="20" font-weight="700">Methods</tspan></text>
-  <text x="18" y="96" font-family="{MONO}" font-size="11" font-weight="600" fill="{t['sub']}">Aug · VAE · GAN</text>
-  <text x="18" y="114" font-family="{MONO}" font-size="11" font-weight="600" fill="{t['sub']}">WGAN-GP · Diffusion</text>
-  <rect x="18" y="128" width="102" height="24" rx="7" fill="{t['violet_soft']}"/>
-  <text x="69" y="144" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['violet']}">Image QA ✓</text>
-  <rect x="128" y="128" width="110" height="24" rx="7" fill="{t['pink_soft']}"/>
-  <text x="183" y="144" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['pink']}">Leakage ✓</text>'''
+  <text x="18" y="26" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['muted']}">DATA QA · 5 METHODS</text>
+  <text x="18" y="54" font-size="11" font-weight="600" fill="{t['sub']}">Day 01 Aug</text>
+  <text x="238" y="54" text-anchor="end" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['emerald']}">838/838</text>
+  <rect x="18" y="61" width="220" height="7" rx="3.5" fill="{t['track']}"/>
+  <rect x="18" y="61" width="220" height="7" rx="3.5" fill="{t['emerald']}"/>
+
+  <text x="18" y="88" font-size="11" font-weight="600" fill="{t['sub']}">Day 02 Apple</text>
+  <text x="238" y="88" text-anchor="end" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['violet']}">38/40</text>
+  <rect x="18" y="95" width="220" height="7" rx="3.5" fill="{t['track']}"/>
+  <rect x="18" y="95" width="209" height="7" rx="3.5" fill="{t['violet']}"/>
+
+  <text x="18" y="122" font-size="11" font-weight="600" fill="{t['sub']}">Day 02 Banana</text>
+  <text x="238" y="122" text-anchor="end" font-family="{MONO}" font-size="11" font-weight="700" fill="{t['pink']}">37/39</text>
+  <rect x="18" y="129" width="220" height="7" rx="3.5" fill="{t['track']}"/>
+  <rect x="18" y="129" width="209" height="7" rx="3.5" fill="{t['pink']}"/>
+
+  <text x="18" y="158" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{t['violet']}">✓ Leakage 0건 · 중복 4건 검출</text>'''
 
         files[f"project-synthetic-{theme}.svg"] = render_project_card(
             num="03",
@@ -482,10 +557,13 @@ def build_all() -> None:
         files[f"other-kimchi-{theme}.svg"] = render_small_card(
             title="조각김치(배추) 이물검출 시스템",
             badge="6인 팀 · AI 서빙 · 화면 · 모델 실험",
-            line1="FastAPI 추론 서버와 화면 6종의 첫 버전을 만들고,",
-            line2="YOLO11 성능 개선 실험(exp160~169)을 담당했습니다.",
-            highlight="3-model WBF mAP50-95 0.802 (Val 104)",
-            foot="YOLO11 · FastAPI · Django/DRF · Docker 7 svcs",
+            line1="FastAPI·화면 6종 초안 구현 및 YOLO11 개선 실험 (Val 104장 mAP50-95)",
+            bars=[
+                ("P2 검출층 (제외)", "0.724", 0.724, False),
+                ("박스 손실 강화 (단일)", "0.780", 0.780, False),
+                ("3모델 앙상블 (WBF)", "0.802", 0.802, True),
+            ],
+            foot="YOLO11 · FastAPI · Django/DRF · PR #30 Merged",
             accent_key="amber",
             soft_key="amber_soft",
             theme=theme,
@@ -494,15 +572,19 @@ def build_all() -> None:
         files[f"other-bodyhero-{theme}.svg"] = render_small_card(
             title="Body Hero (졸업작품 · 학사논문 공동저자)",
             badge="7종 동작 데이터(1,105개) 구축·학습 · 몬스터 디자인",
-            line1="단일 웹캠 1D-CNN 실시간 2D 복싱 체감형 게임 및",
-            line2="협성대학교 컴퓨터공학과 학사학위 졸업논문 (2026.10)",
-            highlight="99.03% (CV 87–91%) · 66,300 Frames · ~11 ms",
-            foot="MediaPipe Pose · 1D-CNN · Godot 4 · Thesis",
+            line1="단일 웹캠 1D-CNN 실시간 2D 복싱 게임 · 협성대 졸업논문 (2026.10)",
+            bars=[
+                ("5겹 교차검증 (미지 녹화)", "87–91%", 0.89, False),
+                ("녹화 단위 홀드아웃", "99.03%", 0.99, True),
+                ("CPU 프레임 추론", "~11 ms", 0.90, False),
+            ],
+            foot="MediaPipe Pose · 1D-CNN · 66,300 Frames · v1.1.0",
             accent_key="pink",
             soft_key="pink_soft",
             theme=theme,
         )
 
+        files[f"how-i-work-{theme}.svg"] = render_principles(theme)
         files[f"stack-{theme}.svg"] = render_stack(theme)
 
     digest = hashlib.sha256("".join(files[k] for k in sorted(files)).encode("utf-8")).hexdigest()[:8]

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="How I Work">
+<defs><style>
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.07s}.d2{animation-delay:.14s}.d3{animation-delay:.22s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.75}to{transform:scale(2.6);opacity:0}}
+.drift{animation:drift 11s ease-in-out infinite alternate}
+.drift2{animation:drift2 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(56px,20px)}}
+@keyframes drift2{to{transform:translate(-64px,-18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Pretendard Variable', Pretendard, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect width="880" height="184" rx="20" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(20 18)">
+  <rect width="272" height="148" rx="15" fill="#1f2631" stroke="#30363d"/>
+  <rect x="16" y="16" width="32" height="22" rx="11" fill="#172554"/>
+  <text x="32" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#60a5fa">01</text>
+  <text x="56" y="31.5" font-size="13.8" font-weight="800" fill="#f0f6fc">실측과 자동 테스트로 확인</text>
+  <text x="16" y="64" font-size="12.5" fill="#c9d1d9">응답 지연·캐시·GPU 트레이드오프를</text>
+  <text x="16" y="84" font-size="12.5" fill="#c9d1d9">직접 측정해 기록하고 테스트로 검증합니다.</text>
+  <rect x="16" y="106" width="173" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+  <text x="26" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#60a5fa">보고서 8종 · pytest · CI</text>
+</g><g transform="translate(304 18)">
+  <rect width="272" height="148" rx="15" fill="#1f2631" stroke="#30363d"/>
+  <rect x="16" y="16" width="32" height="22" rx="11" fill="#064e3b"/>
+  <text x="32" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#34d399">02</text>
+  <text x="56" y="31.5" font-size="13.8" font-weight="800" fill="#f0f6fc">데이터 품질·누수 선점검</text>
+  <text x="16" y="64" font-size="12.5" fill="#c9d1d9">보기 좋은 결과보다 학습 적합성을 우선해</text>
+  <text x="16" y="84" font-size="12.5" fill="#c9d1d9">자동 QA·휴먼 QA·누수 0건을 확인합니다.</text>
+  <rect x="16" y="106" width="170" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+  <text x="26" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">QA 838/838 · Leakage 0</text>
+</g><g transform="translate(588 18)">
+  <rect width="272" height="148" rx="15" fill="#1f2631" stroke="#30363d"/>
+  <rect x="16" y="16" width="32" height="22" rx="11" fill="#2e1065"/>
+  <text x="32" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#a78bfa">03</text>
+  <text x="56" y="31.5" font-size="13.8" font-weight="800" fill="#f0f6fc">실패와 한계까지 코드와 일치</text>
+  <text x="16" y="64" font-size="12.5" fill="#c9d1d9">효과 없던 실험과 제약을 수치로 남기고</text>
+  <text x="16" y="84" font-size="12.5" fill="#c9d1d9">ERD·API·문서를 실제 코드와 맞춥니다.</text>
+  <rect x="16" y="106" width="150" height="24" rx="7" fill="#161b22" stroke="#30363d"/>
+  <text x="26" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#a78bfa">exp160~166 · PR #30</text>
+</g>
+</g>
+</svg>

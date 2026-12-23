@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/header-dark.svg"/><img src="assets/d76022c0/header-light.svg" width="100%" alt="손상우 Sangwoo Son — Vision AI 모델 학습부터 FastAPI · Django · Docker 서빙까지 연결하는 개발자입니다."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/header-dark.svg"/><img src="assets/d3eed7cb/header-light.svg" width="100%" alt="손상우 Sangwoo Son — Vision AI 모델 학습부터 FastAPI · Django · Docker 서빙까지 연결하는 개발자입니다."/></picture>
 
-<a href="#-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-projects-dark.svg"/><img src="assets/d76022c0/btn-projects-light.svg" height="36" alt="Projects"/></picture></a> <a href="#-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-stack-dark.svg"/><img src="assets/d76022c0/btn-stack-light.svg" height="36" alt="Tech Stack"/></picture></a> <a href="https://sonsw4010-cmyk.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-portfolio-dark.svg"/><img src="assets/d76022c0/btn-portfolio-light.svg" height="36" alt="Portfolio Site"/></picture></a> <a href="mailto:sonsw76@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-email-dark.svg"/><img src="assets/d76022c0/btn-email-light.svg" height="36" alt="Email"/></picture></a>
+<a href="#-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-projects-dark.svg"/><img src="assets/d3eed7cb/btn-projects-light.svg" height="36" alt="Projects"/></picture></a> <a href="#-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-stack-dark.svg"/><img src="assets/d3eed7cb/btn-stack-light.svg" height="36" alt="Tech Stack"/></picture></a> <a href="https://sonsw4010-cmyk.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-portfolio-dark.svg"/><img src="assets/d3eed7cb/btn-portfolio-light.svg" height="36" alt="Portfolio Site"/></picture></a> <a href="mailto:sonsw76@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-email-dark.svg"/><img src="assets/d3eed7cb/btn-email-light.svg" height="36" alt="Email"/></picture></a>
 
 </div>
 
@@ -12,11 +12,11 @@
 
 ## 🚀 Projects
 
-<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/project-vision-dark.svg"/><img src="assets/d76022c0/project-vision-light.svg" width="100%" alt="01 Vision Action Platform: YOLO11 Pose 기반 17종 동작·이상행동 추론 및 스켈레톤 합성 웹 플랫폼 (LOSO 85.1%, Docker 5개 서비스)"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/project-vision-dark.svg"/><img src="assets/d3eed7cb/project-vision-light.svg" width="100%" alt="01 Vision Action Platform: YOLO11 Pose 기반 17종 동작·이상행동 추론 및 스켈레톤 합성 웹 플랫폼 (LOSO 85.1%, Docker 5개 서비스)"/></picture></a>
 
 영상 속 사람의 동작·이상행동 17종을 분석하는 웹 플랫폼 · 학습에 없던 사람 기준 정확도 <b>85.1%</b>
 
-<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-github-dark.svg"/><img src="assets/d76022c0/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/vision_action_platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-github-dark.svg"/><img src="assets/d3eed7cb/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
 
 <details>
 <summary><b>자세히 보기</b></summary>
@@ -32,11 +32,11 @@
 
 <br/>
 
-<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/project-beans-dark.svg"/><img src="assets/d76022c0/project-beans-light.svg" width="100%" alt="02 FastAPI ResNet-18 동기·비동기 AI 서빙: 콩잎 질병 3클래스 분류 모델 서빙 및 성능 벤치마크 (비동기 HTTP 응답 80.95% 단축, GPU 추론 22.15 ms)"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/project-beans-dark.svg"/><img src="assets/d3eed7cb/project-beans-light.svg" width="100%" alt="02 FastAPI ResNet-18 동기·비동기 AI 서빙: 콩잎 질병 3클래스 분류 모델 서빙 및 성능 벤치마크 (비동기 HTTP 응답 80.95% 단축, GPU 추론 22.15 ms)"/></picture></a>
 
 콩잎 질병 분류 모델 서빙 · 비동기 큐로 요청 접수 응답 <b>210 ms → 40 ms</b>
 
-<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-github-dark.svg"/><img src="assets/d76022c0/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/fastapi_resnet18"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-github-dark.svg"/><img src="assets/d3eed7cb/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
 
 <details>
 <summary><b>자세히 보기</b></summary>
@@ -52,11 +52,11 @@
 
 <br/>
 
-<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/project-synthetic-dark.svg"/><img src="assets/d76022c0/project-synthetic-light.svg" width="100%" alt="03 Synthetic Data & Generative Lab: Augmentation · VAE · GAN · WGAN-GP · Diffusion 비교 및 이미지 QA · Leakage 검증"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/project-synthetic-dark.svg"/><img src="assets/d3eed7cb/project-synthetic-light.svg" width="100%" alt="03 Synthetic Data & Generative Lab: Augmentation · VAE · GAN · WGAN-GP · Diffusion 비교 및 이미지 QA · Leakage 검증"/></picture></a>
 
 합성 이미지 5가지 기법 비교 · 품질 점검과 데이터 누수 검증 자동화
 
-<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/btn-github-dark.svg"/><img src="assets/d76022c0/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
+<a href="https://github.com/sonsw4010-cmyk/subject11_synthetic_data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/btn-github-dark.svg"/><img src="assets/d3eed7cb/btn-github-light.svg" height="36" alt="GitHub Repo"/></picture></a>
 
 <details>
 <summary><b>자세히 보기</b></summary>
@@ -74,7 +74,7 @@
 
 ## 🤝 Team Projects & More
 
-<a href="https://github.com/ariuck/group_3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/other-kimchi-dark.svg"/><img src="assets/d76022c0/other-kimchi-light.svg" width="49%" alt="조각김치(배추) 이물검출 시스템 (팀 프로젝트 · 데이터 라벨링 · 휴먼 QA)"/></picture></a> <a href="https://github.com/wlgptjd333/body-hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/other-bodyhero-dark.svg"/><img src="assets/d76022c0/other-bodyhero-light.svg" width="49%" alt="Body Hero 졸업작품 (팀 프로젝트 · 동작 학습 데이터 · 몬스터 디자인)"/></picture></a>
+<a href="https://github.com/ariuck/group_3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/other-kimchi-dark.svg"/><img src="assets/d3eed7cb/other-kimchi-light.svg" width="49%" alt="조각김치(배추) 이물검출 시스템 (팀 프로젝트 · 데이터 라벨링 · 휴먼 QA)"/></picture></a> <a href="https://github.com/wlgptjd333/body-hero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/other-bodyhero-dark.svg"/><img src="assets/d3eed7cb/other-bodyhero-light.svg" width="49%" alt="Body Hero 졸업작품 (팀 프로젝트 · 동작 학습 데이터 · 몬스터 디자인)"/></picture></a>
 
 <details>
 <summary><b>팀 프로젝트 상세 보기 (조각김치 이물검출 · Body Hero 졸업작품)</b></summary>
@@ -87,9 +87,15 @@
 
 <br/>
 
+## 🧭 How I Work
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/how-i-work-dark.svg"/><img src="assets/d3eed7cb/how-i-work-light.svg" width="100%" alt="How I Work: 01 실측과 자동 테스트로 확인 (보고서 8종 · pytest · CI) / 02 데이터 품질·누수 선점검 (QA 838/838 · Leakage 0) / 03 실패와 한계까지 코드와 일치 (exp160~166 · PR #30)"/></picture>
+
+<br/>
+
 ## 🛠 Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d76022c0/stack-dark.svg"/><img src="assets/d76022c0/stack-light.svg" width="100%" alt="AI · Vision: Python, PyTorch, YOLO11, OpenCV, scikit-learn, Hugging Face, MediaPipe / Backend · Serving: FastAPI, Django, DRF, Celery, Redis, JWT, PostgreSQL, REST API / Data · Infra: Docker Compose, Pandas, NumPy, Chart.js, pytest, Git / GitHub, Linux"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/d3eed7cb/stack-dark.svg"/><img src="assets/d3eed7cb/stack-light.svg" width="100%" alt="AI · Vision: Python, PyTorch, YOLO11, OpenCV, scikit-learn, Hugging Face, MediaPipe / Backend · Serving: FastAPI, Django, DRF, Celery, Redis, JWT, PostgreSQL, REST API / Data · Infra: Docker Compose, Pandas, NumPy, Chart.js, pytest, Git / GitHub, Linux"/></picture>
 
 <br/>
 
