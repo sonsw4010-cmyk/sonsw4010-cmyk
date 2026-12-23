@@ -257,7 +257,7 @@ def render_header(theme: str) -> str:
       <rect x="0" y="56" width="256" height="7" rx="3.5" fill="{t['track']}"/>
       <rect x="0" y="56" width="207" height="7" rx="3.5" fill="{t['emerald']}"/>
 
-      <text x="0" y="81" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">RTX 3060 Infer: 22.15 ms · Thesis: 99.03%</text>
+      <text x="0" y="81" font-family="{MONO}" font-size="10.5" fill="{t['muted']}">RTX 22.15 ms · Thesis 99.03% (CV 87–91%)</text>
     </g>
   </g></g>
 </g>'''
@@ -419,7 +419,7 @@ def build_all() -> None:
         files[f"project-vision-{theme}.svg"] = render_project_card(
             num="01",
             title="Vision Action Platform",
-            badge="단독 설계 · AI 서빙 & 웹",
+            badge="6인 팀 · AI 서빙 & 웹",
             desc1="YOLO11 Pose 관절(1,226-D)로 17종 동작·이상행동을 추론하고 스켈레톤 합성 영상을 생성하는",
             desc2="Django/DRF · FastAPI · Celery · Redis · PostgreSQL 5-컨테이너 비동기 웹 플랫폼입니다.",
             tags=["YOLO11 Pose", "Random Forest", "Django/DRF", "FastAPI", "Celery", "Redis", "PostgreSQL"],
@@ -447,7 +447,7 @@ def build_all() -> None:
             title="FastAPI ResNet-18 동기·비동기 AI 서빙",
             badge="단독 구현 · 서빙 벤치마크",
             desc1="콩잎 질병 3클래스 ResNet-18 모델을 동기 API와 Celery·Redis 비동기 워커로 이중 구현하고,",
-            desc2="조건별 지연 시간과 캐시 효율을 실측 비교해 아키텍처·성능 기술 보고서 8종으로 정리했습니다.",
+            desc2="응답 시간과 캐시 효과를 측정해 기술 보고서 8종으로 정리했습니다.",
             tags=["ResNet-18", "FastAPI", "Celery", "Redis", "PostgreSQL", "Docker"],
             accent_key="emerald",
             soft_key="emerald_soft",
@@ -470,8 +470,8 @@ def build_all() -> None:
             num="03",
             title="Synthetic Data & Generative Lab",
             badge="단독 구현 · 생성모델 & QA",
-            desc1="동일 기준선(Fruits-360)에서 Augmentation · VAE · GAN · WGAN-GP · Diffusion 5종을 비교하고,",
-            desc2="이미지 품질 자동 점검(QA) 및 Train/Val/Test 데이터 누수(Leakage) 검증 파이프라인을 구축했습니다.",
+            desc1="과일 이미지로 증강 · VAE · GAN · WGAN-GP · Diffusion 5종을 비교하고,",
+            desc2="이미지 품질 자동 점검과 데이터 누수 검증 스크립트를 만들었습니다.",
             tags=["PyTorch", "VAE", "GAN", "WGAN-GP", "Diffusion", "Data QA"],
             accent_key="violet",
             soft_key="violet_soft",
@@ -481,10 +481,10 @@ def build_all() -> None:
 
         files[f"other-kimchi-{theme}.svg"] = render_small_card(
             title="조각김치(배추) 이물검출 시스템",
-            badge="팀 프로젝트 · 데이터 QA · YOLO 개선 · PR #30",
-            line1="YOLO11 이물 검출 학습 데이터 라벨링·휴먼 QA,",
-            line2="v6 성능 실험(exp160~166) 및 파이프라인 검수를 담당했습니다.",
-            highlight="Data QA · YOLO v6 (exp160~166) · PR #30",
+            badge="6인 팀 · AI 서빙 · 화면 · 모델 실험",
+            line1="FastAPI 추론 서버와 화면 6종의 첫 버전을 만들고,",
+            line2="YOLO11 성능 개선 실험(exp160~169)을 담당했습니다.",
+            highlight="3-model WBF mAP50-95 0.802 (Val 104)",
             foot="YOLO11 · FastAPI · Django/DRF · Docker 7 svcs",
             accent_key="amber",
             soft_key="amber_soft",
@@ -496,7 +496,7 @@ def build_all() -> None:
             badge="7종 동작 데이터(1,105개) 구축·학습 · 몬스터 디자인",
             line1="단일 웹캠 1D-CNN 실시간 2D 복싱 체감형 게임 및",
             line2="협성대학교 컴퓨터공학과 학사학위 졸업논문 (2026.10)",
-            highlight="99.03% Acc · 66,300 Frames · ~11 ms CPU",
+            highlight="99.03% (CV 87–91%) · 66,300 Frames · ~11 ms",
             foot="MediaPipe Pose · 1D-CNN · Godot 4 · Thesis",
             accent_key="pink",
             soft_key="pink_soft",

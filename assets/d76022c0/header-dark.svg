@@ -106,7 +106,7 @@
       <rect x="0" y="56" width="256" height="7" rx="3.5" fill="#30363d"/>
       <rect x="0" y="56" width="207" height="7" rx="3.5" fill="#34d399"/>
 
-      <text x="0" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">RTX 3060 Infer: 22.15 ms · Thesis: 99.03%</text>
+      <text x="0" y="81" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8b949e">RTX 22.15 ms · Thesis 99.03% (CV 87–91%)</text>
     </g>
   </g></g>
 </g>
